@@ -11,7 +11,7 @@ updates:
         patterns:
           - '*'
     schedule:
-      interval: daily
+      interval: weekly
     directories:
       - /
       - /.github/actions/bootstrap
