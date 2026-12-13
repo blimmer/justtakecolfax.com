@@ -9,7 +9,7 @@ updates:
           - minor
           - patch
         patterns:
-          - '*'
+          - "*"
     schedule:
       interval: weekly
     directories:
