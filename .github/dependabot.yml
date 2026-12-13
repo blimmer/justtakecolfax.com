@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions-minor-patch:
+        update-types:
+          - minor
+          - patch
+        patterns:
+          - "*"
+    schedule:
+      interval: weekly
+    directories:
+      - /
+      - "/.github/actions/*"
